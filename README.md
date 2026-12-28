@@ -31,9 +31,9 @@ The following options are possible:
 * "bg_opacity": 0.0-1.0 (set the opacity of the background image if shown)
 
 
-Call the function of the clock you want to use with the context to the canvas element, size in px and configuration object. After this the clock will be rendering in the canvas element:
-* context = document.getElementById('clock1_').getContext('2d')
-* clock_conti(context, 200, object);
+Call the function of the clock you want to use with the size in px, canvas context and configuration object. After this the clock will be rendering in the canvas element:
+* context = document.getElementById('clock').getContext('2d')
+* clock_conti(200, context, object);
 
 The following clocks are available (hard to explain, check the link above for the examples):
 * clock_conti: A standard analog clock
